@@ -1,0 +1,55 @@
+/* Basic page setup */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #f4f6f8;
+}
+
+/* Main content width */
+.container {
+  width: min(90%, 1100px);
+  margin: 0 auto;
+  padding: 24px 0;
+}
+
+/* Heading */
+h1 {
+  color: #2563eb;
+  text-align: center;
+}
+
+/* Card */
+.card {
+  padding: 24px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 4px 12px #00000014;
+}
+
+/* Button */
+button {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 6px;
+  color: white;
+  background: #2563eb;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* Smaller screens */
+@media (max-width: 600px) {
+  .container {
+    width: 92%;
+    padding: 16px 0;
+  }
+}
